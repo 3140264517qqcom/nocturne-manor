@@ -19,14 +19,14 @@
 
 ## 立即开始
 
-**推荐方式：** 双击本目录的 `启动游戏.bat`。  
-它会用 `D:\node.exe` 启动本地服务器，并自动打开 `http://localhost:8787`。停止游戏：关闭那个黑色终端窗口，或按 `Ctrl+C`。
+**推荐方式：** Windows 双击本目录的 `启动游戏.bat`。  
+它会先找 PATH 里的 `node`（找不到再试 `D:\node.exe`），启动本地服务器并自动打开 `http://localhost:8787`。停止游戏：关闭那个黑色终端窗口，或按 `Ctrl+C`。
 
 也可以手动启动：
 
 ```powershell
-cd D:\AI\NocturneManor
-D:\node.exe server\index.js
+npm install
+node server\index.js
 # 浏览器打开 http://localhost:8787
 ```
 
