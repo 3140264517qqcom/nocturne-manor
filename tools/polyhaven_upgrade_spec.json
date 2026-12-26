@@ -1,0 +1,50 @@
+[
+  {
+    "asset": "Chandelier_03",
+    "src": "downloads/polyhaven_models/Chandelier_03/Chandelier_03_1k.gltf",
+    "out": "chandelier.glb",
+    "target": [2.6, 2.2, 2.6],
+    "pivot": "top",
+    "name": "chandelier_ph"
+  },
+  {
+    "asset": "vintage_grandfather_clock_01",
+    "src": "downloads/polyhaven_models/vintage_grandfather_clock_01/vintage_grandfather_clock_01_1k.gltf",
+    "out": "grandfather_clock.glb",
+    "target": [0.95, 3.0, 0.55],
+    "pivot": "floor",
+    "name": "grandfather_clock_ph"
+  },
+  {
+    "asset": "ClassicConsole_01",
+    "src": "downloads/polyhaven_models/ClassicConsole_01/ClassicConsole_01_1k.gltf",
+    "out": "side_table.glb",
+    "target": [1.12, 0.86, 0.8],
+    "pivot": "floor",
+    "name": "side_table_ph"
+  },
+  {
+    "asset": "ClassicConsole_01",
+    "src": "downloads/polyhaven_models/ClassicConsole_01/ClassicConsole_01_1k.gltf",
+    "out": "desk.glb",
+    "target": [2.2, 0.98, 0.86],
+    "pivot": "floor",
+    "name": "desk_ph"
+  },
+  {
+    "asset": "GothicCabinet_01",
+    "src": "downloads/polyhaven_models/GothicCabinet_01/GothicCabinet_01_1k.gltf",
+    "out": "bookcase.glb",
+    "target": [3.8, 3.0, 0.62],
+    "pivot": "floor",
+    "name": "bookcase_ph"
+  },
+  {
+    "asset": "GothicBed_01",
+    "src": "downloads/polyhaven_models/GothicBed_01/GothicBed_01_1k.gltf",
+    "out": "canopy_bed.glb",
+    "target": [2.1, 2.2, 2.9],
+    "pivot": "floor",
+    "name": "canopy_bed_ph"
+  }
+]

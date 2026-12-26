@@ -1,0 +1,1841 @@
+{
+  "exportedAt": "2026-12-25T15:55:56.984Z",
+  "game": "夜莺挽歌：黑棘庄园",
+  "version": "1.0.0",
+  "dossier": {
+    "version": 1,
+    "generatedAt": 1798214153992,
+    "roomCode": "J4E6N",
+    "ending": {
+      "id": "dawn",
+      "title": "破晓之钟",
+      "latin": "THE DAWN BELLS",
+      "kicker": "真结局 · 守夜人的黎明",
+      "subtitle": "钟声碎裂之处，天亮了。",
+      "summary": "夜莺钟在晨祷的第七声里裂成两半。圣奥班的钟声第一次不是为了召唤亡魂，而是为了叫醒活人。证据被念出，名字被记下；庄园的灰烬里，有人终于学会了放手。",
+      "epigraph": "“你们不能替死者原谅，但你们可以让活着的人把名字说完。”",
+      "art": "assets/images/endings/dawn.jpg",
+      "color": "#e2c98e",
+      "tone": "bittersweet"
+    },
+    "metrics": {
+      "truth": 5,
+      "rawTruth": 5,
+      "correctTotal": 20,
+      "answerCount": 20,
+      "loyalty": 4,
+      "allyCount": 5,
+      "allies": [
+        "auguste",
+        "faucher",
+        "rose",
+        "pierre",
+        "mathilde"
+      ],
+      "allyNames": [
+        "奥古斯特神父",
+        "福歇医生",
+        "罗丝",
+        "小皮埃尔",
+        "玛蒂尔德·索雷尔"
+      ],
+      "votes": {
+        "silence": 1,
+        "dawn": 8,
+        "burn": 0,
+        "crown": 0,
+        "flee": 0,
+        "rite": 0
+      },
+      "rawCounts": {
+        "silence": 1,
+        "dawn": 3,
+        "burn": 0,
+        "crown": 0,
+        "flee": 0,
+        "rite": 0
+      },
+      "winningChoice": "dawn",
+      "winningChoiceLabel": "敲响黎明之钟",
+      "tieBreak": null,
+      "allowedForced": false,
+      "forcedReason": null,
+      "huntFailed": false,
+      "activeRoles": [
+        "eleonore",
+        "julien",
+        "seraphine",
+        "isaac"
+      ],
+      "npcStances": {
+        "mathilde": "redeemed",
+        "auguste": "ally",
+        "faucher": "ally",
+        "rose": "ally",
+        "pierre": "ally",
+        "camille": "awake",
+        "mercier": "crown",
+        "violette": "red"
+      },
+      "npcStanceNames": {
+        "玛蒂尔德·索雷尔": "redeemed",
+        "奥古斯特神父": "ally",
+        "福歇医生": "ally",
+        "罗丝": "ally",
+        "小皮埃尔": "ally",
+        "卡米耶·德·莫尔奈": "awake",
+        "梅西耶": "crown",
+        "维奥莱特「寡妇」": "red"
+      }
+    },
+    "records": [
+      {
+        "roleId": "eleonore",
+        "name": "艾莉诺玩家",
+        "canonicalName": "艾莉诺·维斯佩尔",
+        "latin": "ÉLÉONORE VESPER",
+        "epithet": "无照女医",
+        "portrait": "assets/images/portraits/eleonore.jpg",
+        "color": "#d9c39a",
+        "present": true,
+        "connected": true,
+        "faction": "vigil",
+        "factionName": "守夜人",
+        "baseFaction": "vigil",
+        "baseFactionName": "守夜人",
+        "factionHistory": [],
+        "status": "生还 · 破晓",
+        "endingTitle": "晨光里的处方",
+        "epilogue": [
+          "1793 年芽月，圣奥班第一次给艾莉诺·维斯佩尔发了一张行医执照。她把诊室设在磨坊街尽头，门口挂着两盏灯：一盏给活人，一盏给那些没能等到医生的名字。",
+          "卡米耶在春天能下床了。她说话仍会偶尔卡在某个音节上，但已经能完整地哼完那支摇篮曲。艾莉诺不再把“救人”当作赎罪——她只是每天按时开门，按时关门，然后回家。",
+          "玛蒂尔德后来把那串银链门钥匙留给了学校和诊所，自己去了里昂的修女院。",
+          "奥古斯特神父在晨祷上念完了你们所有人的名字，一个也没有漏。",
+          "福歇医生在听证会上交出了那枚旧印章，并当众重写了一遍自己的验尸记录。",
+          "小皮埃尔活到了天亮，后来成了圣奥班钟楼的敲钟人——他只敲报时的钟。",
+          "罗丝的解毒剂空瓶被艾莉诺留在了药柜上，旁边贴着一张纸条：“给下一个需要醒来的人。”"
+        ],
+        "statement": [
+          "钟声停下的那一刻，我先把手指按在卡米耶的腕上。有脉搏。这一次，我终于在门内。",
+          "我投给了「敲响黎明之钟」。我想让圣奥班所有人都听见——不是奇迹，是活人的证词。我选了底牌「静观其变」，它在最后时刻为我换来了 3 票的重量（其中包含：同盟、阵营）。",
+          "我和朱利安·德·莫尔奈的同盟不是一句空话：在钟楼终坛上，我们投给了同一边。无论对错，至少我没有在那时松开手。",
+          "我没有改换过阵营，到死都顶着「守夜人」的名字。这算忠诚，还是只是懒得再选一次，我自己也说不清。",
+          "我这一夜读过 1 份档案，解开 2 道机关（其中 2 道由我亲手破开），与活人或亡者交谈 16 次。 夜莺审判的五问里，我答对了 5 问。",
+          "我和奥古斯特神父、福歇医生、玛蒂尔德·索雷尔、罗丝、小皮埃尔说过话。有人因为那些话站到了我们这边，也有人在最后一刻转身离开。 天亮时，奥古斯特神父、福歇医生、罗丝、小皮埃尔、玛蒂尔德·索雷尔的选择站在了终局里。",
+          "天亮了。这一次，钟声不是催人去死，而是催人起床、开门、过日子。"
+        ],
+        "actions": [
+          {
+            "t": "23:47",
+            "type": "阅读档案",
+            "text": "展开邀请函《致艾莉诺·维斯佩尔小姐》",
+            "chapter": 0
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「凯撒密盘」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「祭坛暗格钥匙」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "与奥古斯特神父交谈",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "向奥古斯特追问卡米耶的葬礼",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "证物入册",
+            "text": "获得证物「夜莺回声 · 誓」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "奥古斯特得知告解真相，愿意成为证人",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "奥古斯特神父承诺在黎明敲响晨钟（守夜人盟友）",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "开启门扉",
+            "text": "艾莉诺玩家 用合璧铜钥打开了厨房西侧的落门。",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「白布下的真相」",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "证物入册",
+            "text": "获得证物「第六号受试者验尸结论」",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "证物入册",
+            "text": "获得证物「夜莺回声 · 血」",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "与福歇医生交谈",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "以验尸结论与福歇医生对质",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "福歇医生同意作证（守夜人盟友）",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "与玛蒂尔德谈起宅邸",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "向玛蒂尔德问起卡米耶",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "让玛蒂尔德读到伊莎贝尔的绝笔",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "以卡米耶的吊坠说服玛蒂尔德放手（玛蒂尔德被感化）",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "安抚厨房女仆罗丝",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「牢房钥匙」",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "用解毒剂救了罗丝（罗丝成为盟友）",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "追猎",
+            "text": "银链门在身后轰然合上。黑暗里，某种披着烛泪与铁链的东西睁开了眼睛。",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "在铁笼里找到小皮埃尔",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "皮埃尔说出夜莺四音的回声（3-1-4-2）",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "用牢房钥匙救出小皮埃尔（皮埃尔成为盟友）",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "密约",
+            "text": "【密约】与 赛拉菲娜玩家 立下同盟密约。",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "密约",
+            "text": "【密约】与 朱利安玩家 立下同盟密约。",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "终局抉择",
+            "text": "【密约】艾莉诺玩家 在夜莺审判前投下了自己的终局选择。",
+            "chapter": 4
+          }
+        ],
+        "stats": {
+          "docs": 1,
+          "puzzles": 2,
+          "firstSolves": 2,
+          "dialogues": 16,
+          "factionChanges": 0,
+          "downs": 0,
+          "revives": 0,
+          "counters": 0,
+          "hits": 0,
+          "alliesMade": 1,
+          "betrayalsMade": 0,
+          "betrayalsReceived": 0,
+          "counteredBetrayal": false,
+          "truthCorrect": 5
+        },
+        "vote": {
+          "role": "eleonore",
+          "name": "艾莉诺玩家",
+          "choice": "dawn",
+          "contingency": "none",
+          "base": 1,
+          "faction": 1,
+          "betrayal": 0,
+          "alliance": 1,
+          "martyr": 0,
+          "total": 3,
+          "nulled": false,
+          "countered": false
+        },
+        "submission": {
+          "choice": "dawn",
+          "choiceLabel": "敲响黎明之钟",
+          "contingency": "none",
+          "contingencyLabel": "静观其变",
+          "answers": [
+            "plague",
+            "faucher_pulse",
+            "mathilde_fire",
+            "mimic",
+            "name_and_dawn"
+          ]
+        },
+        "bonds": {
+          "allies": [
+            {
+              "to": "julien",
+              "name": "朱利安·德·莫尔奈",
+              "sameChoice": true
+            }
+          ],
+          "betrayalsMade": [],
+          "betrayalsReceived": [],
+          "pacts": [
+            {
+              "from": "eleonore",
+              "fromName": "艾莉诺·维斯佩尔",
+              "to": "julien",
+              "toName": "朱利安·德·莫尔奈",
+              "kind": "ally",
+              "countered": false,
+              "mine": true
+            },
+            {
+              "from": "seraphine",
+              "fromName": "赛拉菲娜·诺瓦",
+              "to": "eleonore",
+              "toName": "艾莉诺·维斯佩尔",
+              "kind": "ally",
+              "countered": false,
+              "mine": false
+            }
+          ]
+        },
+        "tags": [
+          "盟友"
+        ],
+        "truthCorrect": 5,
+        "sacrificed": false
+      },
+      {
+        "roleId": "julien",
+        "name": "朱利安玩家",
+        "canonicalName": "朱利安·德·莫尔奈",
+        "latin": "JULIEN DE MORNE",
+        "epithet": "失势的龙骑兵上尉",
+        "portrait": "assets/images/portraits/julien.jpg",
+        "color": "#b8a27a",
+        "present": true,
+        "connected": true,
+        "faction": "vigil",
+        "factionName": "守夜人",
+        "baseFaction": "crown",
+        "baseFactionName": "铁钥会",
+        "factionHistory": [
+          {
+            "role": "julien",
+            "from": "crown",
+            "to": "vigil",
+            "at": 1798214151650,
+            "chapter": 4,
+            "source": "journal"
+          }
+        ],
+        "status": "生还 · 破晓",
+        "endingTitle": "被卸下的剑",
+        "epilogue": [
+          "朱利安在晨祷上逐页念完了《东翼封锁报告》，然后解下佩剑，放在教堂祭坛上。军事法庭褫夺了他的军职与姓氏，他没有上诉。",
+          "如今他在圣奥班的济贫院做文书，薪水微薄，手指总被墨水染黑。卡米耶有时会托人给他带一罐果酱。他收下，回一张字条，落款只写“朱利安”，不再有“德·莫尔奈”。",
+          "你的名字最终被写进了黎明后的证词，而不是任何一份通缉令。",
+          "奥古斯特神父在晨祷上念完了你们所有人的名字，一个也没有漏。",
+          "福歇医生在听证会上交出了那枚旧印章，并当众重写了一遍自己的验尸记录。",
+          "小皮埃尔活到了天亮，后来成了圣奥班钟楼的敲钟人——他只敲报时的钟。",
+          "罗丝的解毒剂空瓶被艾莉诺留在了药柜上，旁边贴着一张纸条：“给下一个需要醒来的人。”"
+        ],
+        "statement": [
+          "我原以为赎回姓氏需要一座庄园、一枚家徽，或者一纸特赦。后来才知道，只需要在所有人为我鼓掌之前，先把那份报告念完。",
+          "我投给了「敲响黎明之钟」。我想让圣奥班所有人都听见——不是奇迹，是活人的证词。我选了底牌「静观其变」，它在最后时刻为我换来了 3 票的重量（其中包含：同盟、阵营）。",
+          "我和以撒·科尔贝的同盟不是一句空话：在钟楼终坛上，我们投给了同一边。无论对错，至少我没有在那时松开手。",
+          "直到最后我才知道，艾莉诺·维斯佩尔也把同盟票押在了我这一边。",
+          "我的立场换过 1 次：铁钥会 → 守夜人。每一次改换名字，我都能给自己找到一个足够像样的理由。至于最后那面旗为什么留下，只有我自己知道。",
+          "我这一夜读过 3 份档案，解开 3 道机关（其中 3 道由我亲手破开）。 夜莺审判的五问里，我答对了 5 问。",
+          " 天亮时，奥古斯特神父、福歇医生、罗丝、小皮埃尔、玛蒂尔德·索雷尔的选择站在了终局里。",
+          "天亮了。这一次，钟声不是催人去死，而是催人起床、开门、过日子。"
+        ],
+        "actions": [
+          {
+            "t": "23:47",
+            "type": "阅读档案",
+            "text": "展开邀请函《致朱利安·德·莫尔奈上尉》",
+            "chapter": 0
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「四本异色书」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「半截铜钥 · 书中」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「镜中的年份」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「伊莎贝尔的绝笔」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "证物入册",
+            "text": "获得证物「伊莎贝尔的绝笔」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "阅读档案",
+            "text": "查阅《伊莎贝尔的绝笔》",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "证物入册",
+            "text": "获得证物「伯爵的执念」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "阅读档案",
+            "text": "查阅《伯爵的夜莺实验日志》",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「夜莺四音锁」",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「夜莺之心」",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "追猎",
+            "text": "四音锁解开了。钟锤升起，守夜人在一声真正的钟鸣里化作灰白的蜡泪。通往钟楼的升降梯重新亮起。",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "阵营更易",
+            "text": "朱利安玩家 改换阵营：铁钥会 → 守夜人",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "密约",
+            "text": "【密约】与 以撒玩家 立下同盟密约。",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "终局抉择",
+            "text": "【密约】朱利安玩家 在夜莺审判前投下了自己的终局选择。",
+            "chapter": 4
+          }
+        ],
+        "stats": {
+          "docs": 3,
+          "puzzles": 3,
+          "firstSolves": 3,
+          "dialogues": 0,
+          "factionChanges": 1,
+          "downs": 0,
+          "revives": 0,
+          "counters": 0,
+          "hits": 0,
+          "alliesMade": 1,
+          "betrayalsMade": 0,
+          "betrayalsReceived": 0,
+          "counteredBetrayal": false,
+          "truthCorrect": 5
+        },
+        "vote": {
+          "role": "julien",
+          "name": "朱利安玩家",
+          "choice": "dawn",
+          "contingency": "none",
+          "base": 1,
+          "faction": 1,
+          "betrayal": 0,
+          "alliance": 1,
+          "martyr": 0,
+          "total": 3,
+          "nulled": false,
+          "countered": false
+        },
+        "submission": {
+          "choice": "dawn",
+          "choiceLabel": "敲响黎明之钟",
+          "contingency": "none",
+          "contingencyLabel": "静观其变",
+          "answers": [
+            "plague",
+            "faucher_pulse",
+            "mathilde_fire",
+            "mimic",
+            "name_and_dawn"
+          ]
+        },
+        "bonds": {
+          "allies": [
+            {
+              "to": "isaac",
+              "name": "以撒·科尔贝",
+              "sameChoice": true
+            }
+          ],
+          "betrayalsMade": [],
+          "betrayalsReceived": [],
+          "pacts": [
+            {
+              "from": "eleonore",
+              "fromName": "艾莉诺·维斯佩尔",
+              "to": "julien",
+              "toName": "朱利安·德·莫尔奈",
+              "kind": "ally",
+              "countered": false,
+              "mine": false
+            },
+            {
+              "from": "isaac",
+              "fromName": "以撒·科尔贝",
+              "to": "julien",
+              "toName": "朱利安·德·莫尔奈",
+              "kind": "ally",
+              "countered": false,
+              "mine": false
+            },
+            {
+              "from": "julien",
+              "fromName": "朱利安·德·莫尔奈",
+              "to": "isaac",
+              "toName": "以撒·科尔贝",
+              "kind": "ally",
+              "countered": false,
+              "mine": true
+            }
+          ]
+        },
+        "tags": [
+          "盟友"
+        ],
+        "truthCorrect": 5,
+        "sacrificed": false
+      },
+      {
+        "roleId": "seraphine",
+        "name": "赛拉菲娜玩家",
+        "canonicalName": "赛拉菲娜·诺瓦",
+        "latin": "SÉRAPHINE NOVA",
+        "epithet": "歌剧院夜莺 · 赤灯会密探",
+        "portrait": "assets/images/portraits/seraphine.jpg",
+        "color": "#c7b0a1",
+        "present": true,
+        "connected": true,
+        "faction": "red",
+        "factionName": "赤灯会",
+        "baseFaction": "red",
+        "baseFactionName": "赤灯会",
+        "factionHistory": [
+          {
+            "role": "seraphine",
+            "from": "red",
+            "to": "unbound",
+            "at": 1798214151669,
+            "chapter": 4,
+            "source": "journal"
+          },
+          {
+            "role": "seraphine",
+            "from": "unbound",
+            "to": "red",
+            "at": 1798214151677,
+            "chapter": 4,
+            "source": "journal"
+          }
+        ],
+        "status": "生还 · 破晓",
+        "endingTitle": "唱完的摇篮曲",
+        "epilogue": [
+          "赛拉菲娜把卡米耶从玻璃圣龛里抱出来时，两个人都没有说话。直到晨钟敲第七下，她才终于哭出来，哭得完全不像一个女高音。",
+          "她离开了歌剧院，用伯爵府罚没的款项在圣奥班办了一所免费的音乐学校。每年冬至，孩子们会唱那支摇篮曲。她负责弹琴，卡米耶负责在唱到第四句时，替跑调的孩子们把调子拉回来。",
+          "圣奥班的人记得你曾在赤灯会的灯笼下发过誓，也记得你最后把火留在了钟楼，没有烧向人群。",
+          "玛蒂尔德后来把那串银链门钥匙留给了学校和诊所，自己去了里昂的修女院。",
+          "奥古斯特神父在晨祷上念完了你们所有人的名字，一个也没有漏。",
+          "福歇医生在听证会上交出了那枚旧印章，并当众重写了一遍自己的验尸记录。",
+          "小皮埃尔活到了天亮，后来成了圣奥班钟楼的敲钟人——他只敲报时的钟。",
+          "罗丝的解毒剂空瓶被艾莉诺留在了药柜上，旁边贴着一张纸条：“给下一个需要醒来的人。”"
+        ],
+        "statement": [
+          "我在钟楼里唱完了那支歌。最后一个音落下时，我没有逃，也没有再看身后有没有人追来。",
+          "我投给了「击碎夜莺钟」。我不相信砸碎一件东西就能让一切复原，但有些东西不该再被下一个人拿来许愿。我选了底牌「静观其变」，它在最后时刻为我换来了 1 票的重量。",
+          "我和艾莉诺·维斯佩尔立过同盟，却在终局走上了不同的路。密约没有失效，只是我们都没能说服对方。",
+          "我的立场换过 2 次：赤灯会 → 无旗者 → 赤灯会。每一次改换名字，我都能给自己找到一个足够像样的理由。至于最后那面旗为什么留下，只有我自己知道。",
+          "我这一夜读过 2 份档案，解开 3 道机关（其中 3 道由我亲手破开），与活人或亡者交谈 5 次。 夜莺审判的五问里，我答对了 5 问。",
+          "我和卡米耶·德·莫尔奈说过话。有人因为那些话站到了我们这边，也有人在最后一刻转身离开。 天亮时，奥古斯特神父、福歇医生、罗丝、小皮埃尔、玛蒂尔德·索雷尔的选择站在了终局里。",
+          "天亮了。这一次，钟声不是催人去死，而是催人起床、开门、过日子。"
+        ],
+        "actions": [
+          {
+            "t": "23:47",
+            "type": "阅读档案",
+            "text": "展开邀请函《致赛拉菲娜·诺瓦小姐》",
+            "chapter": 0
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「冬至晚宴的座次」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「主卧黄铜钥匙」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「五位逝者」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「东翼黑铁钥匙」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "证物入册",
+            "text": "获得证物「夜莺回声 · 灰」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「卡米耶的八音盒」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「卡米耶的吊坠」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "阅读档案",
+            "text": "查阅《摇篮曲手稿》",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "在玻璃圣龛前呼唤卡米耶",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "卡米耶说明了夜莺钟的真相",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "以摇篮曲唤回卡米耶的意识（卡米耶苏醒）",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "用吊坠唤起卡米耶对母亲与玛蒂尔德的记忆",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "情感互动",
+            "text": "赛拉菲娜与卡米耶重逢，卡米耶原谅了她",
+            "chapter": 3
+          },
+          {
+            "t": "23:47",
+            "type": "阵营更易",
+            "text": "赛拉菲娜玩家 改换阵营：赤灯会 → 无旗者",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "阵营更易",
+            "text": "赛拉菲娜玩家 改换阵营：无旗者 → 赤灯会",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "密约",
+            "text": "【密约】与 艾莉诺玩家 立下同盟密约。",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "终局抉择",
+            "text": "【密约】赛拉菲娜玩家 在夜莺审判前投下了自己的终局选择。",
+            "chapter": 4
+          }
+        ],
+        "stats": {
+          "docs": 2,
+          "puzzles": 3,
+          "firstSolves": 3,
+          "dialogues": 5,
+          "factionChanges": 2,
+          "downs": 0,
+          "revives": 0,
+          "counters": 0,
+          "hits": 0,
+          "alliesMade": 1,
+          "betrayalsMade": 0,
+          "betrayalsReceived": 0,
+          "counteredBetrayal": false,
+          "truthCorrect": 5
+        },
+        "vote": {
+          "role": "seraphine",
+          "name": "赛拉菲娜玩家",
+          "choice": "silence",
+          "contingency": "none",
+          "base": 1,
+          "faction": 0,
+          "betrayal": 0,
+          "alliance": 0,
+          "martyr": 0,
+          "total": 1,
+          "nulled": false,
+          "countered": false
+        },
+        "submission": {
+          "choice": "silence",
+          "choiceLabel": "击碎夜莺钟",
+          "contingency": "none",
+          "contingencyLabel": "静观其变",
+          "answers": [
+            "plague",
+            "faucher_pulse",
+            "mathilde_fire",
+            "mimic",
+            "name_and_dawn"
+          ]
+        },
+        "bonds": {
+          "allies": [
+            {
+              "to": "eleonore",
+              "name": "艾莉诺·维斯佩尔",
+              "sameChoice": false
+            }
+          ],
+          "betrayalsMade": [],
+          "betrayalsReceived": [],
+          "pacts": [
+            {
+              "from": "seraphine",
+              "fromName": "赛拉菲娜·诺瓦",
+              "to": "eleonore",
+              "toName": "艾莉诺·维斯佩尔",
+              "kind": "ally",
+              "countered": false,
+              "mine": true
+            }
+          ]
+        },
+        "tags": [],
+        "truthCorrect": 5,
+        "sacrificed": false
+      },
+      {
+        "roleId": "isaac",
+        "name": "以撒玩家",
+        "canonicalName": "以撒·科尔贝",
+        "latin": "ISAAC CORBET",
+        "epithet": "钟表匠 · 无旗者",
+        "portrait": "assets/images/portraits/isaac.jpg",
+        "color": "#b9b4a6",
+        "present": true,
+        "connected": true,
+        "faction": "unbound",
+        "factionName": "无旗者",
+        "baseFaction": "unbound",
+        "baseFactionName": "无旗者",
+        "factionHistory": [],
+        "status": "生还 · 破晓",
+        "endingTitle": "不再回声的钟",
+        "epilogue": [
+          "以撒把夜莺钟的碎片熔了，铸成一口只有膝盖高的小钟，挂在圣奥班小学的走廊里。它只报时，声音很钝，像一只旧汤锅。",
+          "他在听证会上承认伪造了四封邀请函，被罚没工坊三年。债还清的那天，他去安妮特墓前坐了一下午，把那只停在七点零七分的怀表放在了墓碑上。第二天，他又去把它拿了回来——他还想再听几年它走动的声音。",
+          "奥古斯特神父在晨祷上念完了你们所有人的名字，一个也没有漏。",
+          "福歇医生在听证会上交出了那枚旧印章，并当众重写了一遍自己的验尸记录。",
+          "小皮埃尔活到了天亮，后来成了圣奥班钟楼的敲钟人——他只敲报时的钟。",
+          "罗丝的解毒剂空瓶被艾莉诺留在了药柜上，旁边贴着一张纸条：“给下一个需要醒来的人。”"
+        ],
+        "statement": [
+          "我造了一口会吃人的钟，又亲手把它拆了。这笔账到死也算不平，但至少从今天起，它不能再替我报时。",
+          "我投给了「敲响黎明之钟」。我想让圣奥班所有人都听见——不是奇迹，是活人的证词。我选了底牌「静观其变」，它在最后时刻为我换来了 2 票的重量（其中包含：同盟）。",
+          "我和朱利安·德·莫尔奈的同盟不是一句空话：在钟楼终坛上，我们投给了同一边。无论对错，至少我没有在那时松开手。",
+          "我没有改换过阵营，到死都顶着「无旗者」的名字。这算忠诚，还是只是懒得再选一次，我自己也说不清。",
+          "我这一夜读过 1 份档案，解开 4 道机关（其中 4 道由我亲手破开）。 夜莺审判的五问里，我答对了 5 问。",
+          " 天亮时，奥古斯特神父、福歇医生、罗丝、小皮埃尔、玛蒂尔德·索雷尔的选择站在了终局里。",
+          "天亮了。这一次，钟声不是催人去死，而是催人起床、开门、过日子。"
+        ],
+        "actions": [
+          {
+            "t": "23:47",
+            "type": "阅读档案",
+            "text": "展开邀请函《致以撒·科尔贝先生》",
+            "chapter": 0
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「停摆的落地钟」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「半截铜钥 · 时间」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「醒神解毒剂」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「醒神解毒剂」",
+            "chapter": 1
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「三乘三铜管阀阵」",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "取得物品",
+            "text": "获得物品「停尸间铁钥」",
+            "chapter": 2
+          },
+          {
+            "t": "23:47",
+            "type": "解谜",
+            "text": "解开谜题「钟锤的平衡」",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "密约",
+            "text": "【密约】与 朱利安玩家 立下同盟密约。",
+            "chapter": 4
+          },
+          {
+            "t": "23:47",
+            "type": "终局抉择",
+            "text": "【密约】以撒玩家 在夜莺审判前投下了自己的终局选择。",
+            "chapter": 4
+          }
+        ],
+        "stats": {
+          "docs": 1,
+          "puzzles": 4,
+          "firstSolves": 4,
+          "dialogues": 0,
+          "factionChanges": 0,
+          "downs": 0,
+          "revives": 0,
+          "counters": 0,
+          "hits": 0,
+          "alliesMade": 1,
+          "betrayalsMade": 0,
+          "betrayalsReceived": 0,
+          "counteredBetrayal": false,
+          "truthCorrect": 5
+        },
+        "vote": {
+          "role": "isaac",
+          "name": "以撒玩家",
+          "choice": "dawn",
+          "contingency": "none",
+          "base": 1,
+          "faction": 0,
+          "betrayal": 0,
+          "alliance": 1,
+          "martyr": 0,
+          "total": 2,
+          "nulled": false,
+          "countered": false
+        },
+        "submission": {
+          "choice": "dawn",
+          "choiceLabel": "敲响黎明之钟",
+          "contingency": "none",
+          "contingencyLabel": "静观其变",
+          "answers": [
+            "plague",
+            "faucher_pulse",
+            "mathilde_fire",
+            "mimic",
+            "name_and_dawn"
+          ]
+        },
+        "bonds": {
+          "allies": [
+            {
+              "to": "julien",
+              "name": "朱利安·德·莫尔奈",
+              "sameChoice": true
+            }
+          ],
+          "betrayalsMade": [],
+          "betrayalsReceived": [],
+          "pacts": [
+            {
+              "from": "isaac",
+              "fromName": "以撒·科尔贝",
+              "to": "julien",
+              "toName": "朱利安·德·莫尔奈",
+              "kind": "ally",
+              "countered": false,
+              "mine": true
+            },
+            {
+              "from": "julien",
+              "fromName": "朱利安·德·莫尔奈",
+              "to": "isaac",
+              "toName": "以撒·科尔贝",
+              "kind": "ally",
+              "countered": false,
+              "mine": false
+            }
+          ]
+        },
+        "tags": [
+          "盟友"
+        ],
+        "truthCorrect": 5,
+        "sacrificed": false
+      }
+    ],
+    "truthTable": [
+      {
+        "id": "q_lock",
+        "q": "三年前冬至夜，东翼的门为何在十一时四十五分被锁上？",
+        "correctAnswer": "伯爵为隔离“灰眠症”，朱利安奉命封锁东翼",
+        "explain": "朱利安在 11:45 奉命封锁东翼，名义是隔离疫情。他并不知道门内后来会发生什么，但正是这道锁断绝了卡米耶的退路。",
+        "correctBy": [
+          "艾莉诺·维斯佩尔",
+          "朱利安·德·莫尔奈",
+          "赛拉菲娜·诺瓦",
+          "以撒·科尔贝"
+        ]
+      },
+      {
+        "id": "q_death",
+        "q": "官方记录称卡米耶于 11:47 死于“心疾猝亡”。哪一项最能证明这份记录是伪造的？",
+        "correctAnswer": "福歇医生的来信承认：卡米耶被抬出东翼时仍有脉搏",
+        "explain": "福歇医生在信中承认，他摸到了卡米耶的脉搏。死亡证明上的 11:47 是伯爵口述的时间，不是死亡时间——她当时还活着。",
+        "correctBy": [
+          "艾莉诺·维斯佩尔",
+          "朱利安·德·莫尔奈",
+          "赛拉菲娜·诺瓦",
+          "以撒·科尔贝"
+        ]
+      },
+      {
+        "id": "q_fire",
+        "q": "是谁点燃了东翼，又为什么？",
+        "correctAnswer": "玛蒂尔德：为了毁掉夜莺钟，却把卡米耶逼进了地下",
+        "explain": "玛蒂尔德在告解中承认，她割断钟绳、点燃东翼，本意是让钟永远哑掉。火却切断了卡米耶的退路，她随后将卡米耶带入密仪厅。",
+        "correctBy": [
+          "艾莉诺·维斯佩尔",
+          "朱利安·德·莫尔奈",
+          "赛拉菲娜·诺瓦",
+          "以撒·科尔贝"
+        ]
+      },
+      {
+        "id": "q_principle",
+        "q": "夜莺钟“唤醒”伊莎贝尔的真正原理是什么？",
+        "correctAnswer": "钟会学习容器里的声音，再把它变成听者最想听见的东西",
+        "explain": "夜莺钟并不能召回死者。它只会先模仿容器里的声音，再放大听者最想听见的东西。伊莎贝尔从未回来——回来的只是伯爵与玛蒂尔德的执念。",
+        "correctBy": [
+          "艾莉诺·维斯佩尔",
+          "朱利安·德·莫尔奈",
+          "赛拉菲娜·诺瓦",
+          "以撒·科尔贝"
+        ]
+      },
+      {
+        "id": "q_camille",
+        "q": "若要卡米耶保持自己、不被钟声覆盖，最关键的是什么？",
+        "correctAnswer": "让她保有自己的名字与记忆，并让活人的晨钟压过夜莺钟",
+        "explain": "卡米耶必须记得自己是谁，同时需要另一口为活人而响的钟——圣奥班的晨钟——压过夜莺钟的共振。这也需要一位愿意站出来的神父。",
+        "correctBy": [
+          "艾莉诺·维斯佩尔",
+          "朱利安·德·莫尔奈",
+          "赛拉菲娜·诺瓦",
+          "以撒·科尔贝"
+        ]
+      }
+    ],
+    "pactsRevealed": [
+      {
+        "from": "eleonore",
+        "fromName": "艾莉诺·维斯佩尔",
+        "to": "julien",
+        "toName": "朱利安·德·莫尔奈",
+        "kind": "ally",
+        "kindLabel": "同盟",
+        "countered": false
+      },
+      {
+        "from": "seraphine",
+        "fromName": "赛拉菲娜·诺瓦",
+        "to": "eleonore",
+        "toName": "艾莉诺·维斯佩尔",
+        "kind": "ally",
+        "kindLabel": "同盟",
+        "countered": false
+      },
+      {
+        "from": "isaac",
+        "fromName": "以撒·科尔贝",
+        "to": "julien",
+        "toName": "朱利安·德·莫尔奈",
+        "kind": "ally",
+        "kindLabel": "同盟",
+        "countered": false
+      },
+      {
+        "from": "julien",
+        "fromName": "朱利安·德·莫尔奈",
+        "to": "isaac",
+        "toName": "以撒·科尔贝",
+        "kind": "ally",
+        "kindLabel": "同盟",
+        "countered": false
+      }
+    ],
+    "timeline": [
+      {
+        "t": "23:47",
+        "chapter": 0,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "阅读档案",
+        "text": "展开邀请函《致艾莉诺·维斯佩尔小姐》",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 0,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "阅读档案",
+        "text": "展开邀请函《致朱利安·德·莫尔奈上尉》",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 0,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "阅读档案",
+        "text": "展开邀请函《致赛拉菲娜·诺瓦小姐》",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 0,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "阅读档案",
+        "text": "展开邀请函《致以撒·科尔贝先生》",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 0,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "旁白",
+        "text": "霜月十七日，子时。黑棘庄园的铁门在身后合拢。",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "章节",
+        "text": "第一章 · 被遗忘的宾客",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "解谜",
+        "text": "解开谜题「停摆的落地钟」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "取得物品",
+        "text": "获得物品「半截铜钥 · 时间」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "解谜",
+        "text": "解开谜题「四本异色书」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "取得物品",
+        "text": "获得物品「半截铜钥 · 书中」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "取得物品",
+        "text": "两半铜钥在烛光下合而为一：「合璧铜钥 · 地窖」。",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "解谜",
+        "text": "解开谜题「冬至晚宴的座次」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "取得物品",
+        "text": "获得物品「主卧黄铜钥匙」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "解谜",
+        "text": "解开谜题「五位逝者」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "取得物品",
+        "text": "获得物品「东翼黑铁钥匙」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "证物入册",
+        "text": "获得证物「夜莺回声 · 灰」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "解谜",
+        "text": "解开谜题「卡米耶的八音盒」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "取得物品",
+        "text": "获得物品「卡米耶的吊坠」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "阅读档案",
+        "text": "查阅《摇篮曲手稿》",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "解谜",
+        "text": "解开谜题「镜中的年份」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "取得物品",
+        "text": "获得物品「伊莎贝尔的绝笔」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "证物入册",
+        "text": "获得证物「伊莎贝尔的绝笔」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "阅读档案",
+        "text": "查阅《伊莎贝尔的绝笔》",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "证物入册",
+        "text": "获得证物「伯爵的执念」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "阅读档案",
+        "text": "查阅《伯爵的夜莺实验日志》",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "解谜",
+        "text": "解开谜题「醒神解毒剂」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "取得物品",
+        "text": "获得物品「醒神解毒剂」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "解谜",
+        "text": "解开谜题「凯撒密盘」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "取得物品",
+        "text": "获得物品「祭坛暗格钥匙」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "与奥古斯特神父交谈",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "向奥古斯特追问卡米耶的葬礼",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "证物入册",
+        "text": "获得证物「夜莺回声 · 誓」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "奥古斯特得知告解真相，愿意成为证人",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "奥古斯特神父承诺在黎明敲响晨钟（守夜人盟友）",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 1,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "开启门扉",
+        "text": "艾莉诺玩家 用合璧铜钥打开了厨房西侧的落门。",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "章节",
+        "text": "第二章 · 火灾之夜",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "旁白",
+        "text": "三方的密使已经注意到你们。从现在起，任何人都可以在日志的「立场」页或密使面前改换阵营。",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "解谜",
+        "text": "解开谜题「三乘三铜管阀阵」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "取得物品",
+        "text": "获得物品「停尸间铁钥」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "解谜",
+        "text": "解开谜题「白布下的真相」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "证物入册",
+        "text": "获得证物「第六号受试者验尸结论」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "证物入册",
+        "text": "获得证物「夜莺回声 · 血」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "旁白",
+        "text": "三枚夜莺回声齐鸣。酒窖北侧的银链门松开了。",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "与福歇医生交谈",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "以验尸结论与福歇医生对质",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "福歇医生同意作证（守夜人盟友）",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "与玛蒂尔德谈起宅邸",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "向玛蒂尔德问起卡米耶",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "让玛蒂尔德读到伊莎贝尔的绝笔",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "以卡米耶的吊坠说服玛蒂尔德放手（玛蒂尔德被感化）",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "安抚厨房女仆罗丝",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "取得物品",
+        "text": "获得物品「牢房钥匙」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 2,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "用解毒剂救了罗丝（罗丝成为盟友）",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "章节",
+        "text": "第三章 · 地下追猎",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "追猎",
+        "text": "银链门在身后轰然合上。黑暗里，某种披着烛泪与铁链的东西睁开了眼睛。",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "在铁笼里找到小皮埃尔",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "皮埃尔说出夜莺四音的回声（3-1-4-2）",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "情感互动",
+        "text": "用牢房钥匙救出小皮埃尔（皮埃尔成为盟友）",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "情感互动",
+        "text": "在玻璃圣龛前呼唤卡米耶",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "情感互动",
+        "text": "卡米耶说明了夜莺钟的真相",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "情感互动",
+        "text": "以摇篮曲唤回卡米耶的意识（卡米耶苏醒）",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "情感互动",
+        "text": "用吊坠唤起卡米耶对母亲与玛蒂尔德的记忆",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "情感互动",
+        "text": "赛拉菲娜与卡米耶重逢，卡米耶原谅了她",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "解谜",
+        "text": "解开谜题「夜莺四音锁」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 3,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "取得物品",
+        "text": "获得物品「夜莺之心」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": null,
+        "actorName": "旁白",
+        "type": "章节",
+        "text": "第四章 · 第十三声钟",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "追猎",
+        "text": "四音锁解开了。钟锤升起，守夜人在一声真正的钟鸣里化作灰白的蜡泪。通往钟楼的升降梯重新亮起。",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "解谜",
+        "text": "解开谜题「钟锤的平衡」",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "阵营更易",
+        "text": "朱利安玩家 改换阵营：铁钥会 → 守夜人",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "阵营更易",
+        "text": "赛拉菲娜玩家 改换阵营：赤灯会 → 无旗者",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "阵营更易",
+        "text": "赛拉菲娜玩家 改换阵营：无旗者 → 赤灯会",
+        "hidden": false
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "密约",
+        "text": "【密约解封】与 赛拉菲娜玩家 立下同盟密约。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "密约",
+        "text": "【密约解封】与 朱利安玩家 立下同盟密约。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "密约",
+        "text": "【密约解封】与 艾莉诺玩家 立下同盟密约。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "密约",
+        "text": "【密约解封】与 朱利安玩家 立下同盟密约。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "密约",
+        "text": "【密约解封】与 以撒玩家 立下同盟密约。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "eleonore",
+        "actorName": "艾莉诺·维斯佩尔",
+        "type": "终局抉择",
+        "text": "【密约解封】艾莉诺玩家 在夜莺审判前投下了自己的终局选择。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "julien",
+        "actorName": "朱利安·德·莫尔奈",
+        "type": "终局抉择",
+        "text": "【密约解封】朱利安玩家 在夜莺审判前投下了自己的终局选择。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "seraphine",
+        "actorName": "赛拉菲娜·诺瓦",
+        "type": "终局抉择",
+        "text": "【密约解封】赛拉菲娜玩家 在夜莺审判前投下了自己的终局选择。",
+        "hidden": true
+      },
+      {
+        "t": "23:47",
+        "chapter": 4,
+        "actor": "isaac",
+        "actorName": "以撒·科尔贝",
+        "type": "终局抉择",
+        "text": "【密约解封】以撒玩家 在夜莺审判前投下了自己的终局选择。",
+        "hidden": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+downloads/
+saves/
+tools/blender-4.5.9-windows-x64/
+tools/sdvenv/
+tools/__pycache__/
+**/__pycache__/
+*.log
+
+# 系统字体（华文楷体、仿宋、Constantia、Old English）不允许再分发，公开仓库不含这些文件。
+game/assets/fonts/
+

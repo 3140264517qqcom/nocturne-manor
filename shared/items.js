@@ -1,0 +1,35 @@
+// 可持有物品。文书类奖励（如伊莎贝尔的信）也可同时作为关键物品被对话条件引用。
+export const ITEMS = {
+  greenhouse_key: { id: 'greenhouse_key', name: '温室钥匙', glyph: '⚿', kind: '钥匙', color: '#7f9a75', description: '一把小巧的铜钥匙，齿口沾着干掉的泥土。卡米耶曾说，温室尽头留着两个人的退路。' },
+  camille_letter: { id: 'camille_letter', name: '卡米耶的情书', glyph: '✉', kind: '信物', color: '#cbbda7', description: '“别转身，艾莉。门没有你想的那么厚。”信纸被反复折过，折痕已经发白。' },
+  smelling_salts: { id: 'smelling_salts', name: '嗅盐', glyph: '⚗', kind: '药剂', color: '#c3d1c7', description: '一只琥珀色的小瓶。可让昏厥者暂时清醒，也能让活人确认自己还活着。' },
+  family_seal: { id: 'family_seal', name: '莫尔奈家徽', glyph: '⚜', kind: '信物', color: '#c7a35d', description: '刻着夜莺与荆棘的家族印章。朱利安一直用它证明自己仍姓莫尔奈。' },
+  dragoon_saber: { id: 'dragoon_saber', name: '龙骑兵佩剑', glyph: '⚔', kind: '武器', color: '#acb3b9', description: '刀刃上有三道缺口，都被仔细磨平。朱利安说它比任何誓言都更懂得守夜。' },
+  east_wing_ledger: { id: 'east_wing_ledger', name: '东翼禁卫名册', glyph: '▤', kind: '文书', color: '#b7a98f', description: '火灾当夜东翼的守卫轮值。22:00 之后的那一页被人整齐撕去。' },
+  red_lantern: { id: 'red_lantern', name: '赤灯会小灯笼', glyph: '▲', kind: '信物', color: '#bf3b3e', description: '一盏可以折起的纸灯笼。灯罩内侧用红墨水写着：“火不认得好人。”' },
+  oil_flask: { id: 'oil_flask', name: '火油', glyph: '♨', kind: '材料', color: '#9b6c3f', description: '一只沉甸甸的铁皮壶，塞子用蜡封死。赤灯会给每个入会者发一壶。' },
+  camille_cloak: { id: 'camille_cloak', name: '卡米耶的披风', glyph: '❧', kind: '信物', color: '#47647b', description: '深蓝色羊毛披风，下摆烧焦了一块。内衬绣着“C.”。三年前，它让一个女孩活着逃出了庄园。' },
+  lockpicks: { id: 'lockpicks', name: '以撒的撬锁工具', glyph: '⚒', kind: '工具', color: '#b59a69', description: '六根长短不一的钢针，用油布仔细包好。以撒说，锁只是还没被说服的门。' },
+  corbet_ledger: { id: 'corbet_ledger', name: '科尔贝家的旧账本', glyph: '▥', kind: '文书', color: '#89765c', description: '账本后半本记的不是钱，是安妮特在庄园的每一天：吃了什么、睡了多久、哪一天开始认不出哥哥。' },
+  pocket_watch: { id: 'pocket_watch', name: '停在七点零七分的怀表', glyph: '◷', kind: '信物', color: '#c6a763', description: '表盖内侧是安妮特的小像。表针停在七点零七分——她咽气的那个清晨。以撒一直没修它。' },
+  half_key_top: { id: 'half_key_top', name: '半截铜钥 · 时间', glyph: '⚿', kind: '钥匙部件', color: '#b8945c', description: '从落地钟暗格里掉出的半截铜钥，断口刻着“时间”。' },
+  half_key_teeth: { id: 'half_key_teeth', name: '半截铜钥 · 书中', glyph: '⚿', kind: '钥匙部件', color: '#b8945c', description: '藏在书房书脊机关里的半截铜钥，断口刻着“书中”。' },
+  cellar_key: { id: 'cellar_key', name: '合璧铜钥 · 地窖', glyph: '🗝', kind: '钥匙', color: '#c29a59', description: '两半铜钥合成的一把旧钥匙。断口严丝合缝，像从未被分开过。厨房西侧的落门可以为它让路。' },
+  east_wing_key: { id: 'east_wing_key', name: '东翼黑铁钥匙', glyph: '⚿', kind: '钥匙', color: '#7a7e85', description: '画廊机关吐出的黑色钥匙，柄端铸着一只展翅的夜莺。它能打开二层长廊的东翼房门。' },
+  bedroom_key: { id: 'bedroom_key', name: '主卧黄铜钥匙', glyph: '⚿', kind: '钥匙', color: '#c4a157', description: '藏在晚宴厅主位银盘下的黄铜钥匙，柄上刻着一枚床幔。' },
+  antidote: { id: 'antidote', name: '醒神解毒剂', glyph: '⚗', kind: '药剂', color: '#c79b58', description: '按褪色药方配成的琥珀色药液：柳树皮、罂粟乳与银盐。能把被“安神汤”拖向沉睡的人拉回来。' },
+  camille_locket: { id: 'camille_locket', name: '卡米耶的吊坠', glyph: '♡', kind: '信物', color: '#c9b28e', description: '八音盒暗屉里的椭圆形小吊坠。打开后，里面是两缕用蓝丝线系在一起的头发。' },
+  isabelle_letter: { id: 'isabelle_letter', name: '伊莎贝尔的绝笔', glyph: '✉', kind: '关键文书', color: '#c8b699', description: '“放过卡米耶。让钟哑掉。你们谁都不必替我活。”这封信或许能让玛蒂尔德停下。' },
+  confession_key: { id: 'confession_key', name: '祭坛暗格钥匙', glyph: '⚿', kind: '钥匙', color: '#9c8e70', description: '凯撒密盘打开后弹出的扁平钥匙。它能打开告解室后的暗格。' },
+  morgue_key: { id: 'morgue_key', name: '停尸间铁钥', glyph: '🗝', kind: '钥匙', color: '#7d858b', description: '铜管接通后从阀门座上弹出来的钥匙，上面挂着一枚刻有“停尸间”的木牌。' },
+  nightingale_core: { id: 'nightingale_core', name: '夜莺之心', glyph: '♁', kind: '圣物', color: '#b52d38', description: '从四音锁中脱出的一枚温热金属核心，像一颗缓慢搏动的心脏。所有阵营都在找它。' },
+  cage_key: { id: 'cage_key', name: '牢房钥匙', glyph: '⚿', kind: '钥匙', color: '#9a8b6c', description: '一把细长的旧钥匙。罗丝说，它能打开密仪厅角落的铁笼。' },
+  silver_needles: { id: 'silver_needles', name: '六枚银针', glyph: '✧', kind: '器具', color: '#cdd7dc', description: '浸过镇静药汁的细银针。在守夜人踉跄时，它们能让那张没有脸的脸安静片刻。' },
+  silver_needle: { id: 'silver_needle', name: '银针', glyph: '✧', kind: '器具', color: '#cdd7dc', description: '一枚淬过镇静药汁的银针，在古井石缝里卡了很久。' },
+};
+
+export const ITEM_USE = {
+  silver_needles: '守夜人近身时按 R 反杀，会消耗银针并延长其僵直。',
+  silver_needle: '守夜人近身时按 R 反杀，会消耗银针并延长其僵直。',
+  smelling_salts: '可在倒地被救起后恢复少量体力（会自动使用一枚）。',
+};
