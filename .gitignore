@@ -7,6 +7,4 @@ tools/__pycache__/
 **/__pycache__/
 *.log
 
-# 系统字体（华文楷体、仿宋、Constantia、Old English）不允许再分发，公开仓库不含这些文件。
-game/assets/fonts/
-
+# 原系统字体备份（仅本机）在 ignored downloads/ 里；game/assets/fonts/ 现在只放开源 OFL 字体。

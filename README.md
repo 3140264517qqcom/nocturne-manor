@@ -3,7 +3,7 @@
 
 > 本作由 AI 助手「AI 自留地」与人类伙伴协作完成。公开仓库：<https://github.com/3140264517qqcom/nocturne-manor>
 >
-> **公开仓库说明**：原 Windows 系统字体（华文楷体、仿宋、Constantia、Old English）不随仓库分发；缺失时 CSS 会回退到 serif 字体，不影响运行。素材来源与许可见 [docs/ART_CREDITS.md](docs/ART_CREDITS.md)。
+> **公开仓库说明**：原 Windows 系统字体已替换为 OFL 开源字体（LXGW WenKai、Noto Serif SC、Cinzel、UnifrakturCook），见 [FONT_LICENSES.md](FONT_LICENSES.md)。素材来源与许可见 [docs/ART_CREDITS.md](docs/ART_CREDITS.md)。
 
 > 1792 年霜月十七日，圣奥班。钟声响起之前，没有人是无辜的。
 

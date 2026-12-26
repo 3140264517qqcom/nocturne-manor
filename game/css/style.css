@@ -2,12 +2,12 @@
    夜莺挽歌：黑棘庄园 · 视觉系统
    Palette: ink / parchment / antique gold / dried crimson / oxidized teal
    ═══════════════════════════════════════════════════════════════ */
-@font-face { font-family: 'NocturneKai'; src: url('/game/assets/fonts/STKAITI.TTF') format('truetype'); font-display: swap; }
-@font-face { font-family: 'NocturneFang'; src: url('/game/assets/fonts/simfang.ttf') format('truetype'); font-display: swap; }
-@font-face { font-family: 'NocturneRoman'; src: url('/game/assets/fonts/constan.ttf') format('truetype'); font-display: swap; }
-@font-face { font-family: 'NocturneRoman'; src: url('/game/assets/fonts/constanb.ttf') format('truetype'); font-weight: 700; font-display: swap; }
-@font-face { font-family: 'NocturneRoman'; src: url('/game/assets/fonts/constani.ttf') format('truetype'); font-style: italic; font-display: swap; }
-@font-face { font-family: 'NocturneOld'; src: url('/game/assets/fonts/OLDENGL.TTF') format('truetype'); font-display: swap; }
+/* 开源 OFL 字体（原 Windows 系统字体已移出公开仓库；许可见 FONT_LICENSES.md） */
+@font-face { font-family: 'NocturneKai'; src: url('/game/assets/fonts/LXGWWenKai-Regular.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'NocturneFang'; src: url('/game/assets/fonts/NotoSerifSC-VF.ttf') format('truetype'); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: 'NocturneRoman'; src: url('/game/assets/fonts/Cinzel-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'NocturneRoman'; src: url('/game/assets/fonts/Cinzel-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'NocturneOld'; src: url('/game/assets/fonts/UnifrakturCook-Bold.woff2') format('woff2'); font-display: swap; }
 
 :root {
   --ink: #06080b;

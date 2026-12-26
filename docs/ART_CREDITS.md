@@ -83,9 +83,13 @@
 
 ## 5. 字体
 
-- 文件位于 `game/assets/fonts/`：`STKAITI.TTF`（华文楷体）、`simfang.ttf`（仿宋）、`constan*.ttf`（Constantia 常规/粗体/斜体）、`OLDENGL.TTF`（Old English Text MT）。
-- 这些文件取自当前 Windows 系统自带字体（或本机可用字体），仅用于本项目本地/演示运行与截图。**系统字体的再分发与商业使用受其各自许可约束；若要把项目公开发布或商业发行，请删除这些文件并替换为你已获得授权的开源字体（例如思源宋体/霞鹜文楷/Noto Serif 等），并更新 `style.css` 的 `@font-face`。** 本仓库不对字体文件授予任何额外许可。游戏运行需要这些字体以保持排版观感；若字体文件缺失，CSS 会回退到 serif 通用字体，功能不受影响。
-- 西文装饰标题还使用了系统 Georgia/serif 作为回退；未打包任何付费字库。
+- 2026-12-26 公开仓库版本已移除原 Windows 系统字体（华文楷体、仿宋、Constantia、Old English Text MT），并换成以下 SIL OFL 1.1 字体：
+  - `LXGWWenKai-Regular.ttf` — LXGW WenKai v1.530（`NocturneKai`，标题/引文）
+  - `NotoSerifSC-VF.ttf` — Noto Serif SC 可变字重（`NocturneFang`，正文）
+  - `Cinzel-Regular.woff2` / `Cinzel-Bold.woff2` — Cinzel（`NocturneRoman`，拉丁标题/眉题）
+  - `UnifrakturCook-Bold.woff2` — UnifrakturCook（`NocturneOld`，角色首字母）
+- 许可全文在 `game/assets/fonts/OFL-*.txt`；说明见根目录 `FONT_LICENSES.md`。字体来源：LXGW WenKai GitHub release v1.530；Noto Serif SC（与《烬城》同一份 OFL 字体文件）；Cinzel 与 UnifrakturCook 的 Fontsource 包（OFL-1.1）。原系统字体仅留在本机 `downloads/removed-system-fonts-20261226/`，不入库。
+- 没打包任何付费字库；字形缺失时 CSS 回退到系统 serif。
 
 ## 6. 软件与库
 
@@ -102,10 +106,10 @@ Three.js 的 MIT 许可文本保留在其发行文件头部（vendor 中的 `thr
 
 ## 7. 字体/素材合规检查清单（发布前）
 
-- [ ] 用已授权字体替换 `game/assets/fonts/` 下全部系统字体，或确认你拥有其嵌入/分发许可。
+- [x] 已用开源的 OFL 字体替换 `game/assets/fonts/` 下全部系统字体（2026-12-26，见 `FONT_LICENSES.md`）。
 - [ ] 复核 Pollinations / wsrv 服务条款对生成图商业用途的要求；必要时替换为原创委托美术。
 - [ ] 保留 `docs/ART_CREDITS.md` 与 Three.js MIT 声明。
-- [ ] 检查 `downloads/` 中可能包含的第三方临时原图/缓存是否需要清理后再分发（当前项目仅在本地 D 盘使用）。
+- [ ] 检查 `downloads/` 中可能包含的第三方临时原图/缓存是否需要清理后再分发（公开仓库已忽略 `downloads/`；内含原系统字体备份，仅本机留存）。
 - [ ] 不将本说明视为法律意见；商业发布请自行进行合规审查。
 
 ---
